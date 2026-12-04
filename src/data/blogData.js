@@ -9,6 +9,7 @@ import { september2026 } from '../blogs/playlists/september2026'
 import { pokeGuessWho } from '../blogs/games/pokeGuessWho'
 import { october2026 } from '../blogs/playlists/october2026'
 import { november2026 } from '../blogs/playlists/november2026'
+import { december2026 } from '../blogs/playlists/december2026'
 import { hongkongVenting } from '../blogs/photo-essays/hongkongVenting'
 import { rowletRun } from '../blogs/games/rowletRun'
 import { cosmicHorror } from '../blogs/movie-reviews/cosmicHorror'
@@ -22,6 +23,7 @@ export const blogData = [
   pokeGuessWho,
   october2026,
   november2026,
+  december2026,
   hongkongVenting,
   // rowletRun,
   // cosmicHorror,
