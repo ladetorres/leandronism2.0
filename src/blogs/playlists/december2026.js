@@ -1,5 +1,5 @@
 export const december2026 = {
-  id: 6,
+  id: 8,
   font: 'site',
   title: 'dessner december playlist',
   urlPath: '/blogs/december-2026-playlist',

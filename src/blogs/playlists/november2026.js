@@ -1,5 +1,5 @@
 export const november2026 = {
-  id: 6,
+  id: 10,
   font: 'site',
   title: 'nostalgia november playlist',
   urlPath: '/blogs/november-2026-playlist',

@@ -207,18 +207,14 @@ function Blogs() {
                     })} ·{' '}
                     {blog.tags && blog.tags.map((tag, tagIndex) => (
                       <span key={tagIndex}>
-                        <a
-                          href="#"
-                          onClick={(e) => e.preventDefault()}
+                        <span
                           style={{
                             color: '#0000EE',
-                            textDecoration: 'none',
-                            cursor: 'pointer',
                             opacity: 1
                           }}
                         >
                           {tag}
-                        </a>
+                        </span>
                         {tagIndex < blog.tags.length - 1 && <span style={{ marginLeft: '1.5px', marginRight: '1.5px' }}> </span>}
                       </span>
                     ))}
